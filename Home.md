@@ -62,6 +62,15 @@ docker run -d \
   ghcr.io/mtclab/proxmox-mcp:latest
 ```
 
+## Screenshots
+
+| | |
+|---|---|
+| ![PVE Dashboard](images/pve-dashboard.png) | ![PVE Datacenter](images/pve-datacenter.png) |
+| ![PVE Login](images/pve-login.png) | ![HomePilot Resources](images/pve-homepilot-resources.png) |
+| ![HomePilot App](images/homepilot-app.png) | ![HomePilot via Proxy](images/homepilot-via-proxy.png) |
+| ![Zabbix Login](images/zabbix-login.png) | ![Zabbix via Proxy](images/zabbix-via-proxy.png) |
+
 ## Wiki Pages
 
 - **[[Installation]]** — git clone, Docker, configuration, Proxmox token setup, MCP client config
