@@ -1,6 +1,8 @@
-# proxmox-mcp
+# homepilot-proxmox-mcp
 
 A Python MCP (Model Context Protocol) server providing **full Proxmox VE API coverage** — VMs, LXC containers, storage, networking, cluster management, and more — through a secure, dual-token authentication model.
+
+> **Note:** This package is **not on PyPI**. Install via git clone + editable install (see [[Installation]]).
 
 ## Features
 
@@ -19,7 +21,10 @@ A Python MCP (Model Context Protocol) server providing **full Proxmox VE API cov
 ## Quick Install
 
 ```bash
-pip install proxmox-mcp
+git clone https://github.com/mtclab/proxmox-mcp-public.git
+cd proxmox-mcp-public
+python -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
 ```
 
 Then configure your MCP client (Claude Desktop, Cursor, etc.):
@@ -28,7 +33,7 @@ Then configure your MCP client (Claude Desktop, Cursor, etc.):
 {
   "mcpServers": {
     "proxmox": {
-      "command": "proxmox-mcp",
+      "command": "homepilot-proxmox-mcp",
       "env": {
         "PROXMOX_URL": "https://pve.example.local:8006",
         "PROXMOX_VERIFY": "false",
@@ -59,7 +64,7 @@ docker run -d \
 
 ## Wiki Pages
 
-- **[[Installation]]** — pip, Docker, configuration, Proxmox token setup, MCP client config
+- **[[Installation]]** — git clone, Docker, configuration, Proxmox token setup, MCP client config
 - **[[Authentication]]** — Dual-token model, least-privilege setup, token creation in PVE
 - **[[Security]]** — SSRF guard, command allowlist, confirm mechanism, audit considerations
 - **[[API Reference]]** — Tool categories, read-only vs elevated, task tracking
@@ -106,7 +111,6 @@ proxmox_mcp/
 ## Links
 
 - **Source**: [github.com/mtclab/proxmox-mcp-public](https://github.com/mtclab/proxmox-mcp-public)
-- **PyPI**: [pypi.org/project/proxmox-mcp](https://pypi.org/project/proxmox-mcp)
 - **PVE API Docs**: [pve.proxmox.com/pve-docs/api-viewer](https://pve.proxmox.com/pve-docs/api-viewer/index.html)
 - **PVE API Wiki**: [pve.proxmox.com/wiki/Proxmox_VE_API](https://pve.proxmox.com/wiki/Proxmox_VE_API)
 

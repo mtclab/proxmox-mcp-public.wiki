@@ -1,6 +1,6 @@
 # Security
 
-proxmox-mcp is designed with defense-in-depth. Multiple security layers protect against accidental and malicious operations.
+homepilot-proxmox-mcp is designed with defense-in-depth. Multiple security layers protect against accidental and malicious operations.
 
 ## Security Layers
 

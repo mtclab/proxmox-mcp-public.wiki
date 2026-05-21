@@ -7,11 +7,16 @@
 - API tokens created in PVE (see [[Authentication]])
 - MCP-compatible client (Claude Desktop, Cursor, etc.)
 
-## pip Install
+## Install via Git Clone
 
 ```bash
-pip install proxmox-mcp
+git clone https://github.com/mtclab/proxmox-mcp-public.git
+cd proxmox-mcp-public
+python -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
 ```
+
+> **Note:** This package is **not on PyPI**. The `homepilot-proxmox-mcp` distribution is only installable via git clone + editable install.
 
 ## Docker
 
@@ -96,7 +101,7 @@ Edit `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS) o
 {
   "mcpServers": {
     "proxmox": {
-      "command": "proxmox-mcp",
+      "command": "homepilot-proxmox-mcp",
       "env": {
         "PROXMOX_URL": "https://pve.example.local:8006",
         "PROXMOX_VERIFY": "false",
@@ -119,7 +124,7 @@ Add to `.cursor/mcp.json` in your project:
 {
   "mcpServers": {
     "proxmox": {
-      "command": "proxmox-mcp",
+      "command": "homepilot-proxmox-mcp",
       "env": {
         "PROXMOX_URL": "https://pve.example.local:8006",
         "PROXMOX_VERIFY": "false",

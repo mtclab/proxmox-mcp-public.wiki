@@ -1,6 +1,6 @@
 # Authentication
 
-proxmox-mcp uses a **dual-token authentication model** that separates read-only access from privileged operations, following the principle of least privilege.
+homepilot-proxmox-mcp uses a **dual-token authentication model** that separates read-only access from privileged operations, following the principle of least privilege.
 
 ## Token Model
 

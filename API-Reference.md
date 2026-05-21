@@ -1,6 +1,6 @@
 # API Reference
 
-proxmox-mcp exposes **150+ MCP tools** organized into functional categories. This page documents the categories, tool naming conventions, and the distinction between read-only and elevated tools.
+homepilot-proxmox-mcp exposes **150+ MCP tools** organized into functional categories. This page documents the categories, tool naming conventions, and the distinction between read-only and elevated tools.
 
 ## Tool Categories
 
